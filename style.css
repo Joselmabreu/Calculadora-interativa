@@ -1,0 +1,91 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+    font-family: sans-serif;
+}
+
+.calculadora {
+    background-color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    width: 300px; /* Largura da calculadora */
+}
+
+.display {
+    background-color: #222;
+    color: white;
+    font-size: 3em;
+    text-align: right;
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    overflow: hidden; /* Para lidar com números longos */
+    word-break: break-all;
+}
+
+.botoes {
+    /* **Foco: Usar Flexbox para o layout dos botões** */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 colunas de tamanho igual */
+    gap: 10px;
+}
+
+/* Estilo base do botão */
+.botoes button {
+    padding: 20px;
+    border: none;
+    border-radius: 50%; /* Botões redondos */
+    font-size: 1.5em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    color: #333;
+    background-color: #e0e0e0;
+}
+
+/* Botões de número e ponto */
+.numero {
+    background-color: #666;
+    color: white;
+}
+
+/* Botões de operação (+, -, x, /) */
+.operador {
+    background-color: #ff9500;
+    color: white;
+}
+
+/* Botões especiais (AC, +/-, %) */
+.especial {
+    background-color: #a6a6a6;
+}
+
+/* Botão de igual (=) */
+.igual {
+    background-color: #ff9500;
+    color: white;
+    /* Faz o botão de igual ocupar 2 colunas */
+    grid-column: span 1;
+    border-radius: 50%;
+}
+
+/* Botão zero (ocupa 2 colunas) */
+.zero {
+    grid-column: span 2; /* Ocupa 2 colunas */
+    border-radius: 40px; /* Ajusta o raio para parecer um botão alongado */
+    text-align: left;
+    padding-left: 30px;
+}
+
+/* Efeitos de hover */
+.botoes button:hover {
+    filter: brightness(1.2);
+}
+
+.igual:hover, .operador:hover {
+    filter: brightness(1.1);
+}

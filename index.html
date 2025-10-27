@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Interativa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculadora">
+        <div class="display" id="display">0</div>
+        
+        <div class="botoes">
+            <button class="operador especial" data-acao="limpar">AC</button>
+            <button class="operador especial" data-acao="mudarSinal">+/-</button>
+            <button class="operador especial" data-operacao="%">%</button>
+            <button class="operador" data-operacao="/">÷</button>
+
+            <button class="numero" data-numero="7">7</button>
+            <button class="numero" data-numero="8">8</button>
+            <button class="numero" data-numero="9">9</button>
+            <button class="operador" data-operacao="*">×</button>
+
+            <button class="numero" data-numero="4">4</button>
+            <button class="numero" data-numero="5">5</button>
+            <button class="numero" data-numero="6">6</button>
+            <button class="operador" data-operacao="-">-</button>
+
+            <button class="numero" data-numero="1">1</button>
+            <button class="numero" data-numero="2">2</button>
+            <button class="numero" data-numero="3">3</button>
+            <button class="operador" data-operacao="+">+</button>
+            
+            <button class="numero zero" data-numero="0">0</button>
+            <button class="numero" data-numero=".">.</button>
+            <button class="igual" data-acao="igual">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
